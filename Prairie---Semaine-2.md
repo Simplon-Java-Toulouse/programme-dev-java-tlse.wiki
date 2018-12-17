@@ -1,6 +1,9 @@
 # Prairie Semaine 2
 ## Objectifs
 
+- Premiers vers la programation
+- Structurer sont site.
+
 ## Lundi
 
 ![giphy.gif](https://media.giphy.com/media/l1BgSLtdDVOKwicla/giphy.gif)
@@ -31,3 +34,16 @@
 
 [**Prairie - jour 10 - This is the end**](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-1/blob/master/Prairie%20-%20jour%2010.pdf)
 
+## Liens Utiles
+
+[**JS**]
+
+* [OC : Apprendez à coder avec Js](https://openclassrooms.com/courses/apprenez-a-coder-avec-javascript)
+* [OC : Dynamisez vos sites avec Js](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript)
+* [MDN : Les bases de Javascript](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_JavaScript)
+* [MDN : Javascript Guite](https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide)
+* [Eloquent Javascript](http://fr.eloquentjavascript.net/)
+* [Codecademy](https://www.codecademy.com/fr/learn/javascript)
+* [Code Combat (Js et Python)](https://codecombat.com/)
+* [Cartes cliquables](http://www.daveweb.fr/blog/vos-cartes-de-france-cliquables-avec-jquery-vector-maps-et-jvector-map.html)
+* [Javascript CrockFord](http://javascript.crockford.com/)
