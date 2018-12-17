@@ -22,11 +22,15 @@
 
 [**Prairie - jour 8 - Le menu s'il vous plait !**](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-1/blob/master/Prairie%20-%20jour%208.pdf)
 
+- [GitHub - Simplon-Java-Toulouse/Defi-Integration](https://github.com/Simplon-Java-Toulouse/Defi-Integration)
+
 ## Jeudi
 
 ![anigif_enhanced-24744-1456155036-8.gif](https://img.buzzfeed.com/buzzfeed-static/static/2016-02/22/10/enhanced/webdr02/anigif_enhanced-24744-1456155036-8.gif)
 
 [**Prairie - jour 9 - Remembrall**](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-1/blob/master/Prairie%20-%20jour%209.pdf)
+
+- [GitHub - Simplon-Java-Toulouse/Todolist-js](https://github.com/Simplon-Java-Toulouse/Todolist-js)
 
 ## Vendredi 
 
