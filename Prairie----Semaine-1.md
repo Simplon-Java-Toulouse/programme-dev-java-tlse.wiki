@@ -32,6 +32,11 @@ Première semaine de prairie, installez-vous et
 
 [Prairie - jour 5 - Projet, projet, projet !](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-1/blob/master/Prairie%20-%20jour%205.pdf)
 
+- CV
+- [GitHub - Simplon-Java-Toulouse/CSS101](https://github.com/Simplon-Java-Toulouse/CSS101)
+- [GitHub - Simplon-Java-Toulouse/CSS-Donut-Whole](https://github.com/Simplon-Java-Toulouse/CSS-Donut-Whole)
+- [GitHub - Simplon-Java-Toulouse/Bootstrap---One-Million-Lines](https://github.com/Simplon-Java-Toulouse/Bootstrap---One-Million-Lines)
+
 > Rendu : Dimanche avant minuit. 
 > [PI: Rendu](https://github.com/Simplon-Java-Toulouse/programme-dev-java-tlse/wiki#rendu)
 > 
