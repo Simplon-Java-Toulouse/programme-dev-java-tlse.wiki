@@ -92,7 +92,7 @@ Première semaine de prairie, installez-vous et
 * [Codecademy](https://www.codecademy.com/learn/web)
 * [Structure des documents](https://fr.wikipedia.org/wiki/Hypertext_Markup_Language#Structure_des_documents_HTML)
 * [CSS : Les bases](https://developer.mozilla.org/fr/Apprendre/Commencer_avec_le_web/Les_bases_CS)
-* [Apprendre le css MDN](https://developer.mozilla.org/fr/Apprendre/CSS)
+* [Apprendre le css MDN](https://developer.mozilla.org/fr/docs/Apprendre/CSS)
 * [Getting started ](https://docs.webplatform.org/wiki/guides/getting_started_with_css)
 * [CSS tutorials](https://docs.webplatform.org/wiki/css/tutorials)
 * [Générateur de box-shadow](https://developer.mozilla.org/fr/docs/Web/CSS/Mod%C3%A8le_de_bo%C3%AEte_CSS/G%C3%A9n%C3%A9rateur_box-shadow)
