@@ -21,7 +21,7 @@ Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous 
 - Table 2 : Bootstrap
 - Table 3 : Semantic UI
 - Table 4 : Foundation
-> **A rendre avant dimanche minuit!**
+> **À Rendre sur sur un repo github et avant dimanche minuit!****
 
 
 ## Mardi
