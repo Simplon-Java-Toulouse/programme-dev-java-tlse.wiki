@@ -50,6 +50,8 @@ Ouvrir la console dév.
 * pareil(2, 3); // le type est le même 
 * pareil(2,"2"); // le type est différent 
 
+### [Exercice DOM](https://github.com/Simplon-Java-Toulouse/DOM_Javascript)
+
 ### Manipuler le DOM
 * [Présentation](http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-Javascript-DOM.pdf)
 * [Tester en ligne : HyperDev!](https://gomix.com/)  
@@ -133,3 +135,6 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 * [Et toujours des tutos!](http://www.tutset.com/)
 * [Awesome!](https://github.com/sindresorhus/awesome)
 * [Des tonnes de cours gratuits en vidéo sur Khan Academy](https://www.khanacademy.org/computing) 
+
+
+
