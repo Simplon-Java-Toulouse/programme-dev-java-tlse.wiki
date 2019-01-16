@@ -65,6 +65,13 @@ Ouvrir la console dév.
 
 
 ## Mercredi  
+
+#### Debug
+* [Le debugger de ChromeDevTools](https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
+
+### Révisions
+
+## Jeudi 
 ### jQuery, c'est parti!
 > Attention! Au cours de vos explorations pour vous former à jQuery, on vous parlera souvent d'AJAX. Pour l'instant, ne prêtez pas attention à cela. On en parlera plus tard.
 ![Run, you fools!](https://img.buzzfeed.com/buzzfeed-static/static/enhanced/terminal01/2011/4/28/16/enhanced-buzz-28256-1304022880-33.jpg)
@@ -86,31 +93,16 @@ Ouvrir la console dév.
 * [RTFM : l'API jQuery](http://api.jquery.com/)
 * [Mémento jQuery](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/memento-des-principales-fonctions)
 
-#### Debug
-* [Le debugger de ChromeDevTools](https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
-
 #### Exercices à rendre dimanche
 * [J'aime les pandas](https://github.com/SimplonSt-Gaudens/love-pandas)
 * [Le bouton magique](https://github.com/SimplonSt-Gaudens/jquery-switcher)
 * [Formulaire de bienvenue](https://github.com/SimplonSt-Gaudens/jq-bienvenue)
-
-### Révisions
 
 
 ## Vendredi
 ### Le moment rassurant
 ![Not alone](http://www.nobledeedsandhotbaths.com/wp-content/uploads/2015/03/keep-calm-cause-you-are-not-alone.jpg)
 * [Le désespoir du développeur](https://www.vikingcodeschool.com/posts/why-learning-to-code-is-so-damn-hard)  
-
-### Randori
-En Javascript, écrire une fonction “maxEtMin()”telle que : 
-* 1 string constitué de chiffres séparés par des espaces en entrée
-* renvoie un string contenant le nombre le plus haut ainsi que le plus bas
-
-**Exemple**
-* maxEtMin("1 2 3 4 5"); // return "5 1"
-* maxEtMin("1 2 -3 4 5"); // return "5 -3"
-* maxEtMin("1 9 3 4 -5"); // return "9 -5"  
 
 ### C'est beau, ça bouge : jQuery UI 
 Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices à rendre cette semaine?
@@ -135,6 +127,3 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 * [Et toujours des tutos!](http://www.tutset.com/)
 * [Awesome!](https://github.com/sindresorhus/awesome)
 * [Des tonnes de cours gratuits en vidéo sur Khan Academy](https://www.khanacademy.org/computing) 
-
-
-
