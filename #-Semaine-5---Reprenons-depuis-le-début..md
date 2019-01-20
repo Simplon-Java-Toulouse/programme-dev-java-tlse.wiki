@@ -16,26 +16,26 @@ ___
 
 #### exercice :
 **CLI (Ligne de commande) :**
-- [NAVIGUER-DANS-LES-DOSSIERS]()
-- [CREER-DOSSIER]()
-- [CREER-FICHIER]()
-- [SUPPRIMER-UN-FICHIER]()
-- [SUPPRIMER-UN-DOSSIER]()
-- [DÉPLACER-UN-DOSSIER-OU-FICHIER]()
-- [CRÉER-UN-DOSSIER-POUR-LES-PROCHAINS-EXOS]() 
+- [NAVIGUER-DANS-LES-DOSSIERS](https://github.com/Simplon-Java-Toulouse/find-my-password)
+- [CREER-DOSSIER](https://github.com/Simplon-Java-Toulouse/bash-exercice)
+- [CREER-FICHIER](https://github.com/Simplon-Java-Toulouse/bash-exercice)
+- [SUPPRIMER-UN-FICHIER](https://github.com/Simplon-Java-Toulouse/bash-exercice)
+- [SUPPRIMER-UN-DOSSIER](https://github.com/Simplon-Java-Toulouse/bash-exercice)
+- [DÉPLACER-UN-DOSSIER-OU-FICHIER](https://github.com/Simplon-Java-Toulouse/bash-exercice)
+- [CRÉER-UN-DOSSIER-POUR-LES-PROCHAINS-EXOS](https://github.com/Simplon-Java-Toulouse/programme-dev-java-tlse/wiki/%23-Semaine-5---Reprenons-depuis-le-d%C3%A9but---Cr%C3%A9er-les-dossier-pour-les-prochains-exercices) 
 
 **GIT/GITHUB :**
-- [INITIALISER-GIT-DANS-DOSSIER]()
-- [AJOUTER-DES-FICHIER-DANS-LE-STAGING]()
-- [FAIRE-UNE-SAUVEGARDE]()
-- [INITIALISER-GIT-DANS-TOUT-LES-DOSSIERS-EXOS]()
-- [CREER-LES-REPOS-CORRESPONDANTS-AU-EXO-SUR-GITHUB]()
-- [PUSH-LES-EXO-SUR-GITHUB]()
+- [INITIALISER-GIT-DANS-DOSSIER](https://github.com/Simplon-Java-Toulouse/programme-dev-java-tlse/wiki/%23-Semaine-5---Reprenons-depuis-le-d%C3%A9but.---Git-Github)
+- [AJOUTER-DES-FICHIER-DANS-LE-STAGING](https://github.com/Simplon-Java-Toulouse/programme-dev-java-tlse/wiki/%23-Semaine-5---Reprenons-depuis-le-d%C3%A9but.---Git-Github)
+- [FAIRE-UNE-SAUVEGARDE](https://github.com/Simplon-Java-Toulouse/programme-dev-java-tlse/wiki/%23-Semaine-5---Reprenons-depuis-le-d%C3%A9but.---Git-Github)
+- [INITIALISER-GIT-DANS-TOUT-LES-DOSSIERS-EXOS](https://github.com/Simplon-Java-Toulouse/programme-dev-java-tlse/wiki/%23-Semaine-5---Reprenons-depuis-le-d%C3%A9but.---Git-Github)
+- [CREER-LES-REPOS-CORRESPONDANTS-AU-EXO-SUR-GITHUB](https://github.com/Simplon-Java-Toulouse/programme-dev-java-tlse/wiki/%23-Semaine-5---Reprenons-depuis-le-d%C3%A9but.---Git-Github)
+- [PUSH-LES-EXO-SUR-GITHUB](https://github.com/Simplon-Java-Toulouse/programme-dev-java-tlse/wiki/%23-Semaine-5---Reprenons-depuis-le-d%C3%A9but.---Git-Github)
 
 **HTML/CSS :**
-- [CREER-UNE-STRUCTURE-HTML]()
-- [IMPORTER-UN-FICHIER-CSS]()
-- [POSITIONEMENT-AVEC-DU-CSS]()
+- [CREER-UNE-STRUCTURE-HTML](https://github.com/Simplon-Java-Toulouse/programme-dev-java-tlse/wiki/%23-Semaine-5---Reprenons-depuis-le-d%C3%A9but.---HTML&CSS)
+- [IMPORTER-UN-FICHIER-CSS](https://github.com/Simplon-Java-Toulouse/programme-dev-java-tlse/wiki/%23-Semaine-5---Reprenons-depuis-le-d%C3%A9but.---HTML&CSS)
+- [POSITIONEMENT-AVEC-DU-CSS](https://github.com/Simplon-Java-Toulouse/programme-dev-java-tlse/wiki/%23-Semaine-5---Reprenons-depuis-le-d%C3%A9but.---HTML&CSS)
 
 **JAVASCRIPT :**
 - [ON-COMMENCE-PAR-OU-?]()
@@ -44,6 +44,7 @@ ___
 - [LES-OPERATEURS-LOGIQUES]()
 - [LES-CONDITIONS]()
 - [LES-FONCTIONS]()
+
 
 
 ## Mardi
