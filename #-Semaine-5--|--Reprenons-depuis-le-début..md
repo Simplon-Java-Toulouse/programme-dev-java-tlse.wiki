@@ -14,7 +14,7 @@ ___
 - [GLOSSAIRE]()
 
 
-#### exercice :
+### Exercice :
 **CLI (Ligne de commande) :**
 - [NAVIGUER-DANS-LES-DOSSIERS](https://github.com/Simplon-Java-Toulouse/find-my-password)
 - [CREER-DOSSIER](https://github.com/Simplon-Java-Toulouse/bash-exercice)
