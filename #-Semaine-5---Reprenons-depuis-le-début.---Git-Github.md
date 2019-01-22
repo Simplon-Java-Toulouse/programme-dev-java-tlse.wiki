@@ -7,7 +7,7 @@ ___
 - Initialiser git dans un dossier
 - Ajouter des fichiers/dossiers dans le suivie de git
 - Faire un commit pour sauvegarder les fichiers
-- 
+
 **Github :**
 - Créer le repository
 - Ajouter un remote (liens distant)
@@ -40,12 +40,12 @@ ___
   - Puis créer un fichier `style.css`
   - Le body doit avoir un couleur de fond rouge, le h1 doit être bleu et le paragraphe jaune.
   - Une fois fait ajouter le fichier `style.css` dans le suivie de git
-  - faire un commit et expliquant de manière claire ce que vous avez réliser comme ajout.
+  - faire un commit et expliquant de manière claire ce que vous avez réaliser comme ajout.
 
 **Étape 3 :**
 - Rendez-vous dans le dossier `GIT_PULL_101`
 - Vous allez initialiser git
-- Puis ajouter le remote en collant le [lien]() que vous avez copier
+- Puis ajouter le remote en collant le `https://github.com/Simplon-Java-Toulouse/GIT_PULL_101` que vous avez copier
 - Pour finir vous allez pull le repository
 
 ### Initialiser git et push sur Github
