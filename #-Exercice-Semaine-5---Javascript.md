@@ -112,6 +112,6 @@ Dans le fichier `operateurs_conditions.js` vous allez faire des conditions.
 - **Condition 6 :**
   - créer une variable `fruit` et stocker `"apple"` dans celle-ci
   - créer une variable `color` et stocker `"green"` dans celle-ci
-  - si `fruit` est égale à `"green"` et `color` est égale à `red` ou `color` est égale à `yellow` ou `color` est égale à `green` afficher `c'est une belle pomme !`
+  - si `fruit` est égale à `"green"` et `"apple"` est égale à `red` ou `color` est égale à `yellow` ou `color` est égale à `green` afficher `c'est une belle pomme !`
   - sinon afficher `je ne suis pas sur que ça soit une pomme !`
 ___
