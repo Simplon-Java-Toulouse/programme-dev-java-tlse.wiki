@@ -15,7 +15,7 @@ Faire de POO avec Typescript et un peu d'ajax.
   - Itterators
 - Ajax
 
-## Lundi 
+## Lundi & Mardi
 #### Objectif :
 On reviens sur quelque base de javascript & git, github.
   - variable
@@ -39,8 +39,9 @@ quelques ressources :
 - [Tutoriel Vidéo TypeScript](https://www.grafikart.fr/tutoriels/typescript-781)
 - [TypeScript — Tips & Tricks – Tomek Sułkowski – Medium](https://medium.com/@tomsu/typescript-tips-tricks-c8fdef998d50)
 
-## Mardi & Mercredi
+## Mercredi
 > comming soon
+
 ## Jeudi 
 
 ## Stage dating
