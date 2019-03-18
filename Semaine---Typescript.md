@@ -25,9 +25,7 @@ On reviens sur quelque base de javascript & git, github.
   - interraction avec l'html.
   - git et github
 ___
-  - Installation de typescript
-  - Initialiser un project avec typescript
-  - Configurer le `tsconfig.json`
+  - Installer de typescript
   - Comment ça marche ?
 
 **Exercice** :
