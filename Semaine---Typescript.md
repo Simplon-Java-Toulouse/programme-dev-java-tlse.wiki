@@ -42,10 +42,11 @@ quelques ressources :
 - [TypeScript — Tips & Tricks – Tomek Sułkowski – Medium](https://medium.com/@tomsu/typescript-tips-tricks-c8fdef998d50)
 
 ## Mardi & Mercredi
-
+> comming soon
 ## Jeudi 
 
 ## Stage dating
 
 ## Vendredi
 
+> comming soon
