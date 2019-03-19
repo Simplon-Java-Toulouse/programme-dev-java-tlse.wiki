@@ -40,12 +40,14 @@ quelques ressources :
 - [TypeScript — Tips & Tricks – Tomek Sułkowski – Medium](https://medium.com/@tomsu/typescript-tips-tricks-c8fdef998d50)
 
 ## Mercredi
-> comming soon
+
+**Exercice** :
+[TS_Mini_CRM](https://github.com/Simplon-Java-Toulouse/TS_Mini_CRM)
 
 ## Jeudi 
 
 ## Stage dating
 
 ## Vendredi
-
-> comming soon
+Correction d'une partie de l'exercice **Mini-CRM**.
+Continuer l'exercice de Mercredi.
