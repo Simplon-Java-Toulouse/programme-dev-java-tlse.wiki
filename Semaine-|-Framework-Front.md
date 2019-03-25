@@ -228,7 +228,7 @@ Les models se déclare avec `v-model`, ce qui va permettre de lier un élément 
 </script>
 ```
 
-Exercices : [VueTS_101](https://github.com/AllanCerveaux/VUETS_101)
+Exercices : [VueTS_101](https://github.com/Simplon-Java-Toulouse/VUETS_101)
 
 
 ## Mardi
