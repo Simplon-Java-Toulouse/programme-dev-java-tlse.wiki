@@ -66,7 +66,7 @@ Ce sont des bouts de notre application qui pourra être appelé dans n'importe q
 
 #### Les différents type de rendue :
 
-**Les Rendus**:
+**Le Rendu Déclaratif**:
 Le rendu déclaratif permet de rendre directement une donnée.
 
 **exemple**:
